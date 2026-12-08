@@ -351,3 +351,11 @@ analysis.
 Datasets, `runs/`, and `.pt`/`.pth` files are ignored by default. Some historical
 checkpoints may already be tracked; confirm the required artifacts exist locally
 rather than assuming every clone or checkout contains them.
+
+## AI usage disclosure
+
+We used AI tools to assist with the reproduction work, particularly to help us
+understand the legacy TensorFlow code in the Google Research reimplementation
+referenced above. This assistance supported our understanding of the original
+code's structure, training workflow, and pruning logic as we developed the
+PyTorch implementation.
